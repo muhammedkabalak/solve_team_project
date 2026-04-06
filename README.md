@@ -79,15 +79,10 @@ Solve-Team/
 │   │   ├── step3/     (loss curves, confusion matrix)
 │   │   ├── step4/     (regularized loss curves)
 │   │   └── step5/     (optimizer comparison, initialization, LR schedule charts)
-│   └── tables/        (CSV metric aggregations per step)
+│  
 │
 ├── responsibilities/   (per-student contribution documentation)
 │
-├── Labs/               (weekly lab reference notebooks)
-│
-├── data_utils.py       (seed-locked stratified splitter, StandardScaler wrapper)
-├── project_config.py   (shared paths and constants)
-├── requirements.txt    (environment dependencies)
 └── README.md
 ```
 
